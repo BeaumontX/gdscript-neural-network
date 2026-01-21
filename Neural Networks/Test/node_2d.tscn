@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://dwbumdi5ybvbb"]
+
+[ext_resource type="Script" uid="uid://d0eivgckgcxx0" path="res://Neural Networks/Test/test.gd" id="1_3ifti"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_3ifti")
+label = null

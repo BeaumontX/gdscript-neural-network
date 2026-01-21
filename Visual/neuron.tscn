@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3 uid="uid://dstlvw1lwx0vr"]
+
+[ext_resource type="Script" uid="uid://duy6pqv0lyrwn" path="res://Visual/GUI_Neuron.gd" id="1_p3cw8"]
+
+[node name="Neuron" type="Control"]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -4.0
+offset_top = -4.0
+offset_right = 4.0
+offset_bottom = 4.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 5.177014
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("1_p3cw8")
+State = 1

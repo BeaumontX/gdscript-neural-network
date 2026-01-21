@@ -1,0 +1,37 @@
+[gd_scene load_steps=3 format=3 uid="uid://b2ssn24ck6snf"]
+
+[ext_resource type="Script" uid="uid://b82hf0b5nn2ue" path="res://Visual/GUI_Layer.gd" id="1_15jgl"]
+[ext_resource type="PackedScene" uid="uid://dstlvw1lwx0vr" path="res://Visual/neuron.tscn" id="2_tyq1r"]
+
+[node name="Layer" type="Control"]
+custom_minimum_size = Vector2(16, 256)
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -8.0
+offset_top = -128.0
+offset_right = 8.0
+offset_bottom = 128.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("1_15jgl")
+NeuronsAmount = 6
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="Neuron" parent="VBoxContainer" instance=ExtResource("2_tyq1r")]
+layout_mode = 2

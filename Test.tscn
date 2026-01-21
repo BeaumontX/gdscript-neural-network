@@ -1,0 +1,39 @@
+[gd_scene load_steps=10 format=3 uid="uid://ptg0rdofg8qc"]
+
+[ext_resource type="Script" uid="uid://csyym3dc10xlr" path="res://Neural Networks/Network/network.gd" id="1_myinc"]
+[ext_resource type="Script" uid="uid://man3oxcnjj76" path="res://Neural Networks/Layers/layer.gd" id="2_2au82"]
+[ext_resource type="Script" uid="uid://ce2uea80qf170" path="res://Neural Networks/Layers/layers_list.gd" id="2_njov2"]
+[ext_resource type="Script" uid="uid://cw3w8kcfnkdfb" path="res://Neural Networks/Layers/layer_output.gd" id="3_8tn2x"]
+[ext_resource type="PackedScene" uid="uid://d8xdsn4462g5" path="res://Visual/network.tscn" id="5_aq4fw"]
+
+[sub_resource type="Resource" id="Resource_8tn2x"]
+script = ExtResource("2_2au82")
+metadata/_custom_type_script = "uid://man3oxcnjj76"
+
+[sub_resource type="Resource" id="Resource_ivycn"]
+script = ExtResource("2_2au82")
+Neurons_Amount = 4
+metadata/_custom_type_script = "uid://man3oxcnjj76"
+
+[sub_resource type="Resource" id="Resource_aq4fw"]
+script = ExtResource("3_8tn2x")
+Neurons_Amount = 5
+metadata/_custom_type_script = "uid://cw3w8kcfnkdfb"
+
+[sub_resource type="Resource" id="Resource_2au82"]
+script = ExtResource("2_njov2")
+Hidden_Layers = Dictionary[int, ExtResource("2_2au82")]({
+0: SubResource("Resource_8tn2x"),
+1: SubResource("Resource_ivycn")
+})
+Output_Layer = SubResource("Resource_aq4fw")
+metadata/_custom_type_script = "uid://ce2uea80qf170"
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Network" type="Node" parent="."]
+script = ExtResource("1_myinc")
+layers = SubResource("Resource_2au82")
+metadata/_custom_type_script = "uid://csyym3dc10xlr"
+
+[node name="Network" parent="Network" instance=ExtResource("5_aq4fw")]
